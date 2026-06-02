@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+            <title>Form</title>
+    </head>
+    <body>
+        <h2>Registration form </h2>
+        <form>
+           <div>
+             <label for ="fullname">FullName:</label> <input type="text" name="fullname" id="fullname" required>
+           </div><br/>
+            <div>
+                 <label for ="email">Email:</label> <input type="text" name="email" id="email" required>
+            </div><br/>
+            <div>
+                <label for ="password">Password:</label> <input type="text" name="password" id="password">
+            </div><br/>
+            <div>
+                <label for ="dateobirth">Date of Birth :</label> <input type="date" name="dateobirth" id="dateobirth">
+            </div>
+            <div>
+                <label for ="photo">Photo:</label> <input type="file" 
+                name="photo" id="photo">
+            </div>
+        <div>
+            <label for ="gender">Gender:</label>
+             <input type="radio"  id="gender" value="Male"> Male
+             <input type="radio" id="gender" value="Female"> Female
+        </div>
+        <div>
+            <label for ="religion">Religion:</label>
+             <input type="checkbox" name="c1" id="Islam" value="Islam">Islam
+             <input type="checkbox" name="c1" id="Hindu" value="Hindu"> Hindu
+        </div>
+        <div>
+             <label for ="Department">Department :</label>
+            <select name="Department">
+                <option value="CSE">CSE</option>
+                <option value="SWE" selected>SWE</option>
+                <option value="ITM">ITM</option>
+                <option value="CIS">CIS</option>
+            </select>
+        </div>
+        <div>
+            <label for ="feedback">FeedBack :</label>
+            <textarea col="30" rows="20"></textarea>
+        </div>
+        <div>
+            <input type="submit" value="Register">
+              <input type="reset" value="clear">
+        </div>
+    </body>
+</html>
